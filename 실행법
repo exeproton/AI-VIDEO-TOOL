@@ -1,0 +1,10 @@
+# 한방 세팅
+!git clone https://github.com/Rudrabha/Wav2Lip.git
+%cd Wav2Lip
+
+!pip install numpy==1.26.4
+!pip install librosa==0.9.2 --no-deps
+!pip install opencv-python-headless==4.8.0.76
+
+!mkdir -p checkpoints
+!wget https://huggingface.co/numz/wav2lip_studio/resolve/main/Wav2Lip.pth -O checkpoints/wav2lip.pth
